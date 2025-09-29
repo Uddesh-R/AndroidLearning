@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SampleApp</string>
+    <string name="button_pushme">PushMe</string>
+    <string name="textOne">Sample Application Text</string>
+    <string name="button_pushme2">Button2</string>
+    <string name="Dial">DialNumber</string>
+    <string name="showLocation">Show Location</string>
+    <string name="openWebPage">Open Webpage</string>
+    <string name="intentView">Intent View All</string>
+    <string name="viewIntentComp">ViewIntentComp</string>
+    <string name="makeToast">Make a Toast</string>
+    <string name="secondaryActivityHdr">Hello, this is the secondary activity</string>
+</resources>
